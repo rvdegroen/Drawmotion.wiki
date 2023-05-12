@@ -11,7 +11,7 @@
 ## Exclusive design principles
 
 - [Study situation ✔](https://github.com/rvdegroen/Drawmotion/wiki/Study-situation)
-- [Prioritise identity](https://github.com/rvdegroen/Drawmotion/wiki/Prioritise-identity)
+- [Prioritise identity ✔](https://github.com/rvdegroen/Drawmotion/wiki/Prioritise-identity)
 - [Ignore conventions](https://github.com/rvdegroen/Drawmotion/wiki/Ignore-conventions)
 - [Add nonsense](https://github.com/rvdegroen/Drawmotion/wiki/Add-nonsense)
 
@@ -21,9 +21,9 @@
 
 ## User testing
 
-- [Week 1](https://github.com/rvdegroen/Drawmotion/wiki/Week-1)
-- [Week 2](https://github.com/rvdegroen/Drawmotion/wiki/Week-2)
-- [Week 3](https://github.com/rvdegroen/Drawmotion/wiki/Week-3)
+- [Week 1 ✔](https://github.com/rvdegroen/Drawmotion/wiki/Week-1)
+- [Week 2 & about user testing ✔](https://github.com/rvdegroen/Drawmotion/wiki/Week-2)
+- [Week 3 ✔](https://github.com/rvdegroen/Drawmotion/wiki/Week-3)
 
 ## Conclusion
 

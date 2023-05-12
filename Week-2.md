@@ -6,10 +6,25 @@ Eric was sick in week 2, so the testing had to be done in week 3.
 
 We had a class on how to test with your user. I made a note of the most important things to remember during testing:
 
-1. Write a test plan
-2. Tell your user to think out loud
-3. Don't answer questions or answer back with a question
-4. Stay neutral, you don't want to tell the user when the task is finished
+## Do's
+
+- Write a test plan
+- Tell your user to think out loud
+- Stay neutral, you don't want to tell the user when the task is finished
+- Clearly define your objective and coals
+- Test early and regularly to fix issues earlier (fail faster)
+- Document the procedures
+- Ask for feedback
+
+## Dont's
+
+- Don't answer questions or answer back with a question
+- Don't help the tester
+- Don't assume no errors means that it's a flawless system
+- Don't ignore ux testing
+- Don't rush through testing
+- Don't forget negative user scenarios
+- Not everything the user wants is good design or should be applicable
 
 # My testplan
 
