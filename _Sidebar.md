@@ -12,8 +12,8 @@
 
 - [Study situation ✔](https://github.com/rvdegroen/Drawmotion/wiki/Study-situation)
 - [Prioritise identity ✔](https://github.com/rvdegroen/Drawmotion/wiki/Prioritise-identity)
-- [Ignore conventions](https://github.com/rvdegroen/Drawmotion/wiki/Ignore-conventions)
-- [Add nonsense](https://github.com/rvdegroen/Drawmotion/wiki/Add-nonsense)
+- [Ignore conventions ✔](https://github.com/rvdegroen/Drawmotion/wiki/Ignore-conventions)
+- [Add nonsense ✔](https://github.com/rvdegroen/Drawmotion/wiki/Add-nonsense)
 
 ## Research
 
